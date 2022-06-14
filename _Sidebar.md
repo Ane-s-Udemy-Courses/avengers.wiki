@@ -1,5 +1,5 @@
 # [home](Home)
-[Informacion](Contact)
+1. [Informacion](Contact)
 
 ## body
 
